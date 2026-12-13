@@ -297,8 +297,9 @@ msgstr "إضافة نص"
 msgid "Add the chapter number"
 msgstr "إضافة رقم الفصل"
 
+#, fuzzy
 msgid "Add to AutoCorrect"
-msgstr ""
+msgstr "إضافة إلى التصحيح التلقائي"
 
 msgid "Add to Document"
 msgstr "إضافة إلى المستند"
@@ -582,9 +583,10 @@ msgstr ""
 msgid "Arabic"
 msgstr "العربية"
 
+#, fuzzy
 msgctxt "numerals"
 msgid "Arabic"
-msgstr ""
+msgstr "أرقام عربية"
 
 msgid "Arch Down"
 msgstr "قوس للأسفل"
@@ -664,8 +666,9 @@ msgstr "التصحيح التلقائي"
 msgid "AutoCorrect Options"
 msgstr "خيارات التصحيح التلقائي"
 
+#, fuzzy
 msgid "AutoCorrect Options…"
-msgstr ""
+msgstr "خيارات التصحيح التلقائي…"
 
 msgid "AutoFit"
 msgstr "احتواء تلقائي"
@@ -979,8 +982,9 @@ msgstr "الفواصل"
 msgid "Breve"
 msgstr "علامة قصيرة"
 
+#, fuzzy
 msgid "Bright Green"
-msgstr ""
+msgstr "أخضر ساطع"
 
 msgid "Brighter +20%"
 msgstr "أكثر سطوعًا +20%"
@@ -1201,8 +1205,9 @@ msgstr "التغيير إلى المستوى 9"
 msgid "Change to Level {n}"
 msgstr ""
 
+#, fuzzy
 msgid "Change to:"
-msgstr ""
+msgstr "تغيير إلى:"
 
 msgid "Change\nChart Type"
 msgstr "تغيير\nنوع المخطط"
@@ -1216,8 +1221,9 @@ msgstr "الأسطر المتغيرة:"
 msgid "Changes"
 msgstr "التغييرات"
 
+#, fuzzy
 msgid "Change…"
-msgstr ""
+msgstr "تغيير…"
 
 msgid "Chapter 1"
 msgstr "الفصل 1"
@@ -1327,8 +1333,9 @@ msgstr "الأنماط المحددة مسموح بها:"
 msgid "Checked symbol"
 msgstr "رمز التحديد"
 
+#, fuzzy
 msgid "Checking for updates…"
-msgstr ""
+msgstr "جارٍ التحقق من التحديثات…"
 
 msgid "Chevron Down"
 msgstr "شيفرون للأسفل"
@@ -1748,11 +1755,13 @@ msgstr ""
 msgid "Couldn't download {name}: {error}"
 msgstr "تعذّر تنزيل {name}: {error}"
 
+#, fuzzy
 msgid "Couldn't get the list of languages: {error}"
-msgstr ""
+msgstr "تعذر جلب قائمة اللغات: {error}"
 
+#, fuzzy
 msgid "Couldn't install: {error}"
-msgstr ""
+msgstr "تعذر التثبيت: {error}"
 
 msgid "Couldn't make WordCraft the default: {error}"
 msgstr "تعذّر جعل WordCraft التطبيق الافتراضي: {error}"
@@ -1760,14 +1769,16 @@ msgstr "تعذّر جعل WordCraft التطبيق الافتراضي: {error}"
 msgid "Couldn't open {path}: {error}"
 msgstr "تعذّر فتح {path}: {error}"
 
+#, fuzzy
 msgid "Couldn't remove: {error}"
-msgstr ""
+msgstr "تعذر الإزالة: {error}"
 
 msgid "Couldn't save {name}, so it is still open and nothing was lost: {error}"
 msgstr "تعذّر حفظ {name}، لذا بقي مفتوحًا ولم يُفقد شيء: {error}"
 
+#, fuzzy
 msgid "Couldn't turn on downloading: {error}"
-msgstr ""
+msgstr "تعذر تفعيل التنزيل: {error}"
 
 msgid "Count by:"
 msgstr "العدّ بمقدار:"
@@ -1919,8 +1930,9 @@ msgstr "التشيكية"
 msgid "Danish"
 msgstr "الدنماركية"
 
+#, fuzzy
 msgid "Dark Blue"
-msgstr ""
+msgstr "أزرق داكن"
 
 msgid "Dark Mode"
 msgstr "الوضع الداكن"
@@ -1928,8 +1940,9 @@ msgstr "الوضع الداكن"
 msgid "Dark page (white text on black)"
 msgstr "صفحة داكنة (نص أبيض على أسود)"
 
+#, fuzzy
 msgid "Dark Red"
-msgstr ""
+msgstr "أحمر داكن"
 
 msgid "Dark Variations"
 msgstr "تنويعات داكنة"
@@ -1937,8 +1950,9 @@ msgstr "تنويعات داكنة"
 msgid "Dark with Shadow"
 msgstr "داكن مع ظل"
 
+#, fuzzy
 msgid "Dark Yellow"
-msgstr ""
+msgstr "أصفر داكن"
 
 msgid "Darker −20%"
 msgstr "أكثر قتامة −20%"
@@ -2438,8 +2452,9 @@ msgstr "الهولندية أو Nederlands أو nl"
 msgid "E-mail Messages"
 msgstr "رسائل البريد الإلكتروني"
 
+#, fuzzy
 msgid "East"
-msgstr ""
+msgstr "الشرق"
 
 msgid "Ecuador"
 msgstr "الإكوادور"
@@ -3098,8 +3113,9 @@ msgstr "الألمانية (ألمانيا)"
 msgid "Germany"
 msgstr "ألمانيا"
 
+#, fuzzy
 msgid "Get the list of languages again"
-msgstr ""
+msgstr "جلب قائمة اللغات مجددًا"
 
 msgid "Get the Missing Fonts"
 msgstr ""
@@ -3113,8 +3129,9 @@ msgstr "getartcraft.com/apps/wordcraft"
 msgid "Gets the list of Language packs, then this language's pack if there is one."
 msgstr "يجلب قائمة حزم اللغة، ثم حزمة هذه اللغة إن وُجدت."
 
+#, fuzzy
 msgid "Getting the list of languages…"
-msgstr ""
+msgstr "جارٍ جلب قائمة اللغات…"
 
 msgid "Glow Colors"
 msgstr "ألوان التوهج"
@@ -3176,11 +3193,13 @@ msgstr "علامة منخفضة"
 msgid "Gray 0%"
 msgstr "رمادي 0%"
 
+#, fuzzy
 msgid "Gray-25%"
-msgstr ""
+msgstr "رمادي-25%"
 
+#, fuzzy
 msgid "Gray-50%"
-msgstr ""
+msgstr "رمادي-50%"
 
 msgid "Greater than"
 msgstr "أكبر من"
@@ -3335,9 +3354,10 @@ msgstr "تمييز\nحقول الدمج"
 msgid "Highlighter"
 msgstr "قلم التمييز"
 
+#, fuzzy
 msgctxt "numerals"
 msgid "Hindi"
-msgstr ""
+msgstr "أرقام هندية"
 
 msgid "Home folder"
 msgstr "المجلد الرئيسي"
@@ -3450,8 +3470,9 @@ msgstr "إذا…إذن…وإلا"
 msgid "If…Then…Else…"
 msgstr "إذا…إذن…وإلا…"
 
+#, fuzzy
 msgid "Ignore Once"
-msgstr ""
+msgstr "تجاهل مرة واحدة"
 
 msgid "Ignore punctuation characters"
 msgstr "تجاهل علامات الترقيم"
@@ -3729,11 +3750,13 @@ msgstr "الداخل:"
 msgid "Inspect Styles at Selection"
 msgstr "فحص الأنماط عند التحديد"
 
+#, fuzzy
 msgid "Install"
-msgstr ""
+msgstr "تثبيت"
 
+#, fuzzy
 msgid "Install ({size})"
-msgstr ""
+msgstr "تثبيت ({size})"
 
 msgid "Install Language Pack"
 msgstr "تثبيت حزمة لغة"
@@ -3741,14 +3764,17 @@ msgstr "تثبيت حزمة لغة"
 msgid "Install spelling ({size})"
 msgstr "تثبيت الإملاء ({size})"
 
+#, fuzzy
 msgid "Installed"
-msgstr ""
+msgstr "مثبّت"
 
+#, fuzzy
 msgid "Installing turns on downloading of fonts and Language packs from GitHub."
-msgstr ""
+msgstr "يؤدي التثبيت إلى تفعيل تنزيل الخطوط وحزم اللغات من GitHub."
 
+#, fuzzy
 msgid "Installing… {percent}%"
-msgstr ""
+msgstr "جارٍ التثبيت… {percent}%"
 
 msgid "Institution"
 msgstr "المؤسسة"
@@ -3963,20 +3989,25 @@ msgstr "بيانات اللغة"
 msgid "Language Packs"
 msgstr "حزم اللغات"
 
+#, fuzzy
 msgid "Language packs"
-msgstr ""
+msgstr "حزم اللغات"
 
+#, fuzzy
 msgid "Language packs aren't available in the browser"
-msgstr ""
+msgstr "حزم اللغات غير متاحة في المتصفح"
 
+#, fuzzy
 msgid "Language packs aren't available in the browser."
-msgstr ""
+msgstr "حزم اللغات غير متاحة في المتصفح."
 
+#, fuzzy
 msgid "Language packs come from a test source: {source}"
-msgstr ""
+msgstr "تأتي حزم اللغات من مصدر اختبار: {source}"
 
+#, fuzzy
 msgid "Language packs need the font store folder, and there is none on this computer."
-msgstr ""
+msgstr "تحتاج حزم اللغات إلى مجلد مخزن الخطوط، ولا يوجد مجلد على هذا الجهاز."
 
 msgid "Language Preferences…"
 msgstr "تفضيلات اللغة…"
@@ -4153,8 +4184,9 @@ msgstr "المستوى {n}"
 msgid "Levels:"
 msgstr "المستويات:"
 
+#, fuzzy
 msgid "Licence: {licence}. Source: {source}"
-msgstr ""
+msgstr "الترخيص: {licence}. المصدر: {source}"
 
 msgid "Liechtenstein"
 msgstr "ليختنشتاين"
@@ -4600,8 +4632,9 @@ msgstr "تباين أعلى +20%"
 msgid "More Gradients…"
 msgstr "تدرّجات إضافية…"
 
+#, fuzzy
 msgid "More options"
-msgstr ""
+msgstr "مزيد من الخيارات"
 
 msgid "More Paper Sizes…"
 msgstr "أحجام ورق إضافية…"
@@ -4996,8 +5029,9 @@ msgstr "لا يجري تحرير معادلة"
 msgid "Not equal to"
 msgstr "لا يساوي"
 
+#, fuzzy
 msgid "Not in Dictionary"
-msgstr ""
+msgstr "ليس في القاموس"
 
 msgid "Not installed — shown as"
 msgstr ""
@@ -5215,8 +5249,9 @@ msgstr ""
 msgid "Only web (http, https) and email (mailto) links can be followed"
 msgstr "يمكن فتح ارتباطات الويب (http، https) والبريد (mailto) فقط"
 
+#, fuzzy
 msgid "Only you can turn on downloading: click the button yourself. Agents can install once it is on."
-msgstr ""
+msgstr "أنت وحدك من يمكنه تفعيل التنزيل: انقر الزر بنفسك. ويمكن للوكلاء التثبيت بعد تفعيله."
 
 msgctxt "spacing"
 msgid "Open"
@@ -7190,14 +7225,16 @@ msgstr "الإملاء والقواعد"
 msgid "Spelling &\nGrammar"
 msgstr "الإملاء\nوالقواعد"
 
+#, fuzzy
 msgid "Spelling and grammar are checked in English (United States)."
-msgstr ""
+msgstr "يُدقَّق الإملاء والقواعد بالإنجليزية (الولايات المتحدة)."
 
 msgid "Spelling and grammar are checked in {language}."
 msgstr "يُدقَّق الإملاء والقواعد بلغة {language}."
 
+#, fuzzy
 msgid "Spelling dictionaries and hyphenation for more languages. English is built in."
-msgstr ""
+msgstr "قواميس الإملاء والوصل لمزيد من اللغات. الإنجليزية مضمّنة."
 
 msgid "Spelling Suggestions"
 msgstr "اقتراحات الإملاء"
@@ -7379,8 +7416,9 @@ msgstr "مرجع خفيف"
 msgid "Suggested"
 msgstr "مقترح"
 
+#, fuzzy
 msgid "Suggestions"
-msgstr ""
+msgstr "الاقتراحات"
 
 msgid "Sum"
 msgstr "المجموع"
@@ -7584,8 +7622,9 @@ msgstr ""
 msgid "TC entry fields"
 msgstr "حقول إدخال TC"
 
+#, fuzzy
 msgid "Teal"
-msgstr ""
+msgstr "أزرق مخضر"
 
 msgid "Technology"
 msgstr "التقنية"
@@ -7722,8 +7761,9 @@ msgstr "المستند محمي"
 msgid "The document is read only, except for regions marked editable."
 msgstr "المستند للقراءة فقط، باستثناء المناطق المعلَّمة كقابلة للتحرير."
 
+#, fuzzy
 msgid "The document or selection changed. Check again to continue."
-msgstr ""
+msgstr "تغيّر المستند أو التحديد. أعد التحقق للمتابعة."
 
 msgid "The document will be saved with a password. Save it to protect it."
 msgstr "سيُحفظ المستند بكلمة مرور. احفظه لحمايته."
@@ -7776,8 +7816,9 @@ msgstr "حقل قائمة المستلمين الذي يملأ كل جزء من 
 msgid "The spelling and grammar check is complete."
 msgstr "اكتمل تدقيق الإملاء والقواعد."
 
+#, fuzzy
 msgid "The spelling and hyphenation data WordCraft uses, and their licences."
-msgstr ""
+msgstr "بيانات الإملاء والوصل التي يستخدمها WordCraft وتراخيصها."
 
 msgid "The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}"
 msgstr "تعذّرت قراءة القاموس الإملائي للغة {language}، لذا لا يُدقَّق. الملف: {file}. السبب: {reason}"
@@ -8080,8 +8121,9 @@ msgstr ""
 msgid "Turning object"
 msgstr ""
 
+#, fuzzy
 msgid "Turquoise"
-msgstr ""
+msgstr "فيروزي"
 
 msgid "Two"
 msgstr "اثنان"
@@ -8667,14 +8709,16 @@ msgstr "{language} (القاموس غير قابل للقراءة)"
 msgid "{language} (no dictionary)"
 msgstr "{language} (بلا قاموس)"
 
+#, fuzzy
 msgid "{language} ({region})"
-msgstr ""
+msgstr "{language} ({region})"
 
 msgid "{language} is now the document's default language."
 msgstr "أصبحت {language} اللغة الافتراضية للمستند."
 
+#, fuzzy
 msgid "{language} proofing isn't installed."
-msgstr ""
+msgstr "التدقيق اللغوي لـ {language} غير مثبت."
 
 msgid "{language}: no dictionary found"
 msgstr "{language}: لم يُعثر على قاموس"
@@ -8712,20 +8756,23 @@ msgstr "لم يُعثر على {name}."
 msgid "{n} entries marked."
 msgstr "وُضعت علامة على {n} من الإدخالات."
 
+#, fuzzy
 msgid "{n} KB"
-msgstr ""
+msgstr "{n} ك.ب"
 
 msgid "{n} lines"
 msgstr "{n} سطر"
 
+#, fuzzy
 msgid "{n} MB"
-msgstr ""
+msgstr "{n} م.ب"
 
 msgid "{n} pt"
 msgstr "{n} نقطة"
 
+#, fuzzy
 msgid "{paper}   {width} × {height}"
-msgstr ""
+msgstr "{paper}   {width} × {height}"
 
 msgid "{selected} of {chars} characters"
 msgstr ""
